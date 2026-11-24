@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/banner.png" alt="An agent's words, held to what it can do: an eval harness that checks an agent's plan against a contract and the catalog, catches a hallucinated column and holds an overwrite for approval."></p>
+
 # prompt-ops-eval-harness
 
 [![CI](https://github.com/jkelleman/prompt-ops-eval-harness/actions/workflows/ci.yml/badge.svg)](https://github.com/jkelleman/prompt-ops-eval-harness/actions/workflows/ci.yml)
