@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/card.gif" alt="Guardrails for a data agent’s plans. Checks what a data agent plans to do against the real tables before anything runs. Animation: A made-up column tries to join five real ones and is stopped at the gate."></p>
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/card.png"><img src="assets/card.gif" alt="Guardrails for a data agent’s plans. Checks what a data agent plans to do against the real tables before anything runs. Animation: A made-up column tries to join five real ones and is stopped at the gate."></picture></p>
 
 # prompt-ops-eval-harness
 
