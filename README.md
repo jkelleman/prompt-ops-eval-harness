@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.png" alt="An agent's words, held to what it can do: an eval harness that checks an agent's plan against a contract and the catalog, catches a hallucinated column and holds an overwrite for approval."></p>
+<p align="center"><img src="assets/card.gif" alt="Guardrails for a data agent’s plans. Checks what a data agent plans to do against the real tables before anything runs. Animation: A made-up column tries to join five real ones and is stopped at the gate."></p>
 
 # prompt-ops-eval-harness
 
